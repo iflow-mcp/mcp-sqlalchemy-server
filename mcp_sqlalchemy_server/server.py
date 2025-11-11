@@ -48,7 +48,7 @@ def get_connection(readonly=True, uid: Optional[str] = None, pwd: Optional[str] 
 
 
 ### MCP ###
-mcp = FastMCP('mcp-sqlalchemy-server', transport=["stdio", "sse"])
+mcp = FastMCP('mcp-sqlalchemy-server')
 
 @mcp.tool(
     name="podbc_get_schemas",
